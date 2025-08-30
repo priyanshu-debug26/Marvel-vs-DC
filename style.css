@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0%;
+    margin: 0%;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.marvel,
+.dc{
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.5s ease;
+    position: relative;
+}
+
+.marvel {
+    background-color: rgb(154, 0, 0);
+    color: white;
+}
+
+.dc {
+    background-color: rgb(6, 6, 173);
+    color: white;
+}
+
+.divider {
+    width: 1px;
+    background-color: rgba(0, 0, 0, 0.682);
+}
+
+.marvel-logo {
+    background-image: url(images/marvel\ logo.png);
+    background-size: contain;
+    background-size: 70%;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+    transition: transform 0.5s ease;
+}
+
+.dc-logo {
+    background-image: url(images/Dc\ logo.png);
+    background-size: contain;
+    background-size: 48%;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+    transform: scale(0.8);
+    transition: transform 0.5s ease;
+}
+
+.marvelh2, .marvelp,
+.dch2, .dcp {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.5s ease;
+  text-align: center;
+}
+
+.marvel:hover{
+    box-shadow: 0px 0px 30px rgb(255, 255, 255);
+    z-index: 2;
+}
+.marvel:hover h2, .marvel:hover p{
+    opacity: 1;
+    transform: translateY(0);
+}
+.marvel:hover .marvel-logo {
+  transform: scale(1.2);
+}
+.dc:hover{
+    box-shadow: 0px 0px 30px rgb(255, 255, 255);
+    z-index: 2;
+}
+.dc:hover h2, .dc:hover p{
+    opacity: 1;
+    transform: translateY(0);
+}
+.dc:hover .dc-logo {
+  transform: scale(1);
+}
+.marvel:hover .dc section{
+    opacity: 0;
+}
+.marvel a, .dc a {
+    text-decoration: none;
+    color: inherit;
+}
+.marvel.section,
+.dc.section,
+.marvel.section:visited,
+.dc.section:visited,
+.marvel.section:hover,
+.dc.section:hover,
+.marvel.section:active,
+.dc.section:active {
+    text-decoration: none;
+    color: white;
+    font-weight:bold;
+    font-style: oblique;
+}
